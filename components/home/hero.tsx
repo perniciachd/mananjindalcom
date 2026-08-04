@@ -4,11 +4,14 @@ import { motion } from 'framer-motion'
 import Link from 'next/link'
 import { ArrowRight, ChevronRight } from 'lucide-react'
 
+// NOTE: every stat below must be defensible if a buyer asks "how do you get to that number?"
+// Vague inflated counts (50+ clients, 100+ systems) get discounted by sophisticated buyers and
+// take the rest of the page down with them. Verify these against your own records and adjust.
 const stats = [
-  { value: '15+', label: 'Years Experience' },
-  { value: '3000+', label: 'Developers Mentored' },
-  { value: '50+', label: 'Enterprise Clients' },
-  { value: '100+', label: 'AI Systems Architected' },
+  { value: '15+', label: 'Years shipping production systems' },
+  { value: '4.8★', label: 'Corporate training rating' },
+  { value: '3', label: 'Production GenAI platforms architected' },
+  { value: '3', label: 'Regions — India, US, Singapore teams led' },
 ]
 
 export function Hero() {
@@ -58,37 +61,37 @@ export function Hero() {
         >
           <div className="flex items-center gap-2 px-3 py-1.5 rounded-full border border-ai-blue/30 bg-ai-blue/10 text-ai-blue text-xs font-medium tracking-wide">
             <span className="w-1.5 h-1.5 rounded-full bg-ai-blue animate-pulse" />
-            Enterprise AI Architect &amp; Transformation Consultant
+            LLM Evaluation &amp; Reliability Architect
           </div>
         </motion.div>
 
-        {/* Headline */}
+        {/* Headline — leads with the buyer's problem, not the job title */}
         <motion.h1
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.1 }}
           className="text-4xl sm:text-5xl lg:text-7xl font-bold tracking-tight text-balance leading-[1.08] mb-6"
         >
-          Enterprise GenAI{' '}
-          <span className="gradient-text">Architect</span>
-          {' & '}
+          Your GenAI demo works.{' '}
           <br className="hidden lg:block" />
-          AI Transformation{' '}
-          <span className="gradient-text">Consultant</span>
+          Now make it{' '}
+          <span className="gradient-text">reliable enough to ship</span>.
         </motion.h1>
 
-        {/* Subheadline */}
+        {/* Subheadline — specific mechanisms, not consultant abstractions */}
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.2 }}
           className="text-lg lg:text-xl text-muted-foreground max-w-2xl leading-relaxed mb-10"
         >
-          15+ years across enterprise engineering, cloud architecture, and scalable systems —
-          now helping organizations evolve toward AI-native systems and modern technology transformation.
+          I build the evaluation and reliability layer that turns a promising LLM prototype into
+          production software — LLM-as-a-judge frameworks, shadow-eval regression gates, hallucination
+          guardrails, observability and hard cost controls. Fifteen years of production engineering
+          underneath, so it ships as real infrastructure rather than notebooks.
         </motion.p>
 
-        {/* CTAs */}
+        {/* CTAs — one primary path, one proof path, one training path */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -101,23 +104,21 @@ export function Hero() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 bg-foreground text-background font-semibold rounded-md text-sm hover:bg-foreground/90 transition-colors group"
           >
-            Schedule Enterprise Strategy Session
+            Book an eval readiness call
             <ArrowRight size={16} className="group-hover:translate-x-0.5 transition-transform" />
           </a>
-          <a
-            href="https://cal.com/mananjindal/training"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href="/case-studies"
             className="inline-flex items-center gap-2 px-6 py-3 bg-transparent border border-border text-foreground font-medium rounded-md text-sm hover:bg-secondary transition-colors group"
           >
-            Schedule AI Strategy Call
+            See how I build evals
             <ChevronRight size={16} className="group-hover:translate-x-0.5 transition-transform" />
-          </a>
+          </Link>
           <Link
             href="/trainings"
             className="inline-flex items-center gap-2 px-6 py-3 text-ai-blue font-medium text-sm hover:text-ai-blue/80 transition-colors group"
           >
-            Explore Enterprise Programs
+            Team training programs
             <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" />
           </Link>
         </motion.div>

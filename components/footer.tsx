@@ -1,24 +1,27 @@
 import Link from 'next/link'
 import { Linkedin, Twitter, Mail, ExternalLink, FileText } from 'lucide-react'
 
+// The main nav is intentionally short; the footer is what keeps every route crawlable
+// and internally linked. If you add a page, add it here too.
 const defaultFooterLinks = {
   Services: [
-    { label: 'Enterprise AI Trainings', href: '/trainings' },
-    { label: 'AI Consulting', href: '/consulting' },
+    { label: 'Eval & Reliability Consulting', href: '/consulting' },
     { label: 'GenAI Architecture', href: '/architecture' },
+    { label: 'Team Trainings', href: '/trainings' },
+    { label: 'Responsible AI Training', href: '/responsible-ai-training' },
     { label: 'Workshops & Speaking', href: '/workshops' },
   ],
   Company: [
     { label: 'About Manan', href: '/about' },
     { label: 'Case Studies', href: '/case-studies' },
-    { label: 'AI Insights', href: '/insights' },
+    { label: 'Insights', href: '/insights' },
     { label: 'Contact', href: '/contact' },
   ],
   Expertise: [
+    { label: 'LLM Evaluation & Judges', href: '/architecture' },
+    { label: 'Reliability Guardrails', href: '/architecture' },
+    { label: 'LLM Observability & FinOps', href: '/architecture' },
     { label: 'RAG Systems', href: '/architecture' },
-    { label: 'Multi-Agent AI', href: '/architecture' },
-    { label: 'LLMOps', href: '/architecture' },
-    { label: 'AI Product Engineering', href: '/consulting' },
   ],
 }
 
@@ -40,8 +43,9 @@ export function Footer({ customExpertiseLinks }: FooterProps = {}) {
               <span className="font-semibold text-foreground">Manan Jindal</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed mb-6 max-w-xs">
-              Enterprise GenAI Architect & AI Transformation Consultant. Helping organizations
-              build production-grade AI systems that deliver real business value.
+              LLM Evaluation & Reliability Architect. I build the evaluation layer that makes
+              GenAI systems shippable — backed by 15 years of full-stack and cloud engineering,
+              so it lands as production infrastructure rather than notebooks.
             </p>
             <div className="flex items-center gap-4">
               <a
@@ -112,9 +116,9 @@ export function Footer({ customExpertiseLinks }: FooterProps = {}) {
             &copy; {new Date().getFullYear()} Manan Jindal. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
-            <span className="text-xs text-muted-foreground">Enterprise GenAI Architect</span>
+            <span className="text-xs text-muted-foreground">LLM Evaluation &amp; Reliability</span>
             <span className="text-xs text-muted-foreground/50">&middot;</span>
-            <span className="text-xs text-muted-foreground">AI Transformation Consultant</span>
+            <span className="text-xs text-muted-foreground">Full-Stack GenAI Engineering</span>
           </div>
         </div>
       </div>

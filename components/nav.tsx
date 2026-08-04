@@ -8,16 +8,19 @@ import { Menu, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { ThemeToggle } from '@/components/theme-toggle'
 
+// Ten top-level items read as a brochure and gave a visitor no idea what to click.
+// Six focused ones each answer a different buyer question: who are you, what do you sell,
+// can you prove it, can you teach my team, do you know your stuff, how do I reach you.
+// The overlapping pages (/responsible-ai-training, /workshops) stay live and stay linked
+// from the footer and from within the pages that own them.
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About' },
-  { href: '/trainings', label: 'AI Trainings' },
-  { href: '/responsible-ai-training', label: 'Responsible AI' },
   { href: '/consulting', label: 'Consulting' },
-  { href: '/architecture', label: 'GenAI Architecture' },
-  { href: '/insights', label: 'Insights' },
   { href: '/case-studies', label: 'Case Studies' },
-  { href: '/workshops', label: 'Workshops' },
+  { href: '/trainings', label: 'Trainings' },
+  { href: '/architecture', label: 'Architecture' },
+  { href: '/insights', label: 'Insights' },
   { href: '/contact', label: 'Contact' },
 ]
 
