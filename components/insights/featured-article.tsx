@@ -44,7 +44,7 @@ export function FeaturedArticle() {
               <span>Enterprise AI Series</span>
             </div>
             <a
-              href="https://medium.com"
+              href="https://medium.com/@manan_jindal"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-sm text-ai-blue font-medium hover:gap-3 transition-all"

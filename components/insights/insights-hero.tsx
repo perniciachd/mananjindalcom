@@ -29,7 +29,7 @@ export function InsightsHero() {
               </h1>
             </div>
             <a
-              href="https://medium.com"
+              href="https://medium.com/@manan_jindal"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 px-4 py-2 border border-border rounded-md text-sm text-muted-foreground hover:text-foreground hover:border-ai-blue/50 transition-colors"

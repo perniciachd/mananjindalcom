@@ -16,6 +16,7 @@ const sections = [
       },
       {
         title: 'Five Minutes to Diagnose a 401: A Production AI Reliability Story',
+        url: 'https://medium.com/@manan_jindal/five-minutes-to-diagnose-a-401-a-production-ai-reliability-story-1ded1ac75c46',
         desc: 'How refusing to retry an authentication error turned a 30-minute outage into a 5-minute fix. A production incident from a finance compliance tool, and the retry policy that made fast diagnosis possible.',
         category: 'AI Reliability',
         readTime: '6 min',
@@ -84,6 +85,12 @@ const sections = [
   },
 ]
 
+// Every card previously pointed at the same single article, so a visitor clicking
+// three different titles landed on the same page — which reads as "these don't exist".
+// Cards now use their own `url`, falling back to the Medium profile.
+// TODO: give each entry a real `url`, or remove entries that were never published.
+const PROFILE_URL = 'https://medium.com/@manan_jindal'
+
 export function ArticleGrid() {
   return (
     <section className="py-16 pb-24">
@@ -97,7 +104,7 @@ export function ArticleGrid() {
               {section.articles.map((article, i) => (
                 <motion.a
                   key={article.title}
-                  href="https://medium.com/@manan_jindal/five-minutes-to-diagnose-a-401-a-production-ai-reliability-story-1ded1ac75c46"
+                  href={article.url ?? PROFILE_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   initial={{ opacity: 0, y: 20 }}
