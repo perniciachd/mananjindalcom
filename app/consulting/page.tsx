@@ -1,36 +1,42 @@
 import { Nav } from '@/components/nav'
 import { Footer } from '@/components/footer'
 import { ConsultingHero } from '@/components/consulting/consulting-hero'
+import { Offers } from '@/components/consulting/offers'
 import { ConsultingServices } from '@/components/consulting/consulting-services'
 import { EngagementModel } from '@/components/consulting/engagement-model'
 import { TransformationFramework } from '@/components/consulting/transformation-framework'
 
 export const metadata = {
-  title: 'AI Consulting Services | Enterprise GenAI Strategy & Architecture',
-  description: 'Enterprise AI strategy and architecture consulting by Manan Jindal. Strategic AI consulting for enterprises ready to build production-grade AI systems with measurable business outcomes.',
+  title: 'LLM Evaluation & Reliability Consulting | Fixed-Price Engagements',
+  description:
+    'Fixed-price LLM evaluation and reliability engagements — readiness audits from $8k, evaluation framework sprints, and reliability retainers. Published prices, defined scope.',
   keywords: [
-    'Enterprise AI Consulting',
-    'GenAI Strategy Consulting',
-    'AI Architecture Consulting India',
-    'RAG Consulting Services',
-    'Multi-Agent Systems Consulting',
-    'Enterprise AI Transformation',
-    'AI Product Engineering',
+    'LLM Evaluation Consulting',
+    'AI Reliability Consulting',
+    'LLM-as-a-Judge Implementation',
+    'GenAI Evaluation Framework',
+    'LLM Observability Consulting',
+    'RAG Evaluation Consulting',
+    'AI Governance Consulting',
     'LLMOps Consulting',
-    'Corporate AI Strategy',
+    'GenAI Architecture Consulting',
   ],
   openGraph: {
-    title: 'AI Consulting Services | Enterprise GenAI Strategy',
-    description: 'Strategic AI consulting for enterprises ready to build production-grade AI systems. RAG, multi-agent architectures, and AI transformation expertise.',
+    title: 'LLM Evaluation & Reliability Consulting | Fixed-Price Engagements',
+    description:
+      'Readiness audits from $8k, framework sprints, and reliability retainers. Published prices, defined scope, no hourly billing.',
     url: 'https://mananjindal.com/consulting',
   },
 }
 
+// Offers sits directly under the hero: a visitor should be able to self-qualify
+// on price and scope before reading anything else.
 export default function ConsultingPage() {
   return (
     <main>
       <Nav />
       <ConsultingHero />
+      <Offers />
       <ConsultingServices />
       <EngagementModel />
       <TransformationFramework />
